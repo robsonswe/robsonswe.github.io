@@ -2,8 +2,6 @@ import { useTranslation } from "react-i18next";
 
 export default function EditorialHero() {
   const { t } = useTranslation();
-  const subtitle = t("hero.subtitle");
-  const subtitleParts = subtitle.split("&");
 
   return (
     <section aria-labelledby="ed-title" className="flex flex-col gap-8 pb-10 border-b border-rule">
@@ -13,15 +11,7 @@ export default function EditorialHero() {
             Robson Santana
           </h1>
           <p className="font-serif text-xl md:text-2xl text-ink-muted">
-            {subtitleParts.length > 1 ? (
-              <>
-                {subtitleParts[0]}
-                <span className="italic text-accent">&amp;</span>
-                {subtitleParts.slice(1).join("&")}
-              </>
-            ) : (
-              subtitle
-            )}
+            {t("hero.subtitle")}
           </p>
         </div>
         <div className="lg:col-span-5">

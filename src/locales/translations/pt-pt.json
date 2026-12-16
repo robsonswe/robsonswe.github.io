@@ -1,11 +1,10 @@
 {
   "hero": {
-    "subtitle": "Engenharia de software e análise de dados",
+    "subtitle": "Sistemas, workflows e analytics",
     "intro": "Desenvolvo sítios, aplicações web e automações com IA, e gero e analiso dados de negócio, da base de dados ao painel."
   },
   "capabilities": {
     "title": "O que faço",
-    "subtitle": "O que construo em cada área.",
     "items": [
       {
         "title": "Sistemas e arquitetura",
@@ -47,8 +46,8 @@
     "next": "Seguinte"
   },
   "meta": {
-    "title": "Robson Santana | Engenharia de software e análise de dados",
-    "description": "Robson Santana. Engenharia de software e análise de dados: aplicações web, automações com IA, bases de dados e painéis."
+    "title": "Robson Santana | Sistemas, workflows e analytics",
+    "description": "Robson Santana. Sistemas, workflows e analytics: aplicações web, automações com IA, bases de dados e painéis."
   },
   "footer": {
     "copyright": "© {{year}} Robson Santana"

@@ -5,6 +5,7 @@
   /* ========== Palette ========== */
 
   --color-paper: #F6F4EF;
+  --color-paper-bright: #FBFaf7;
   --color-paper-alt: #ECE8DF;
   --color-ink: #181816;
   --color-ink-muted: #5E5C56;
@@ -83,6 +84,20 @@ h1, h2, h3, h4, h5, h6 {
 
 p, li {
   text-wrap: pretty;
+}
+
+.n8n-canvas {
+  background-color: var(--color-paper-bright);
+  background-image: radial-gradient(#d5cfc2 0.8px, transparent 0.8px);
+  background-size: 9px 9px;
+  padding: 3px;
+}
+
+.n8n-canvas svg {
+  width: 100%;
+  height: auto;
+  max-height: 78px;
+  display: block;
 }
 
 @source "./app/**/*.{ts,tsx,js,jsx}";

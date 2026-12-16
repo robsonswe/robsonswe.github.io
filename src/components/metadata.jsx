@@ -12,7 +12,7 @@ function MetaData(props) {
         <meta property="og:title" content={props.pageTitle} key="title" />
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="description" content={t("meta.description", { defaultValue: "Robson Santana — Software engineering & data analysis. Production backend systems and decision-grade data pipelines." })} />
+        <meta name="description" content={t("meta.description", { defaultValue: "Robson Santana — Systems, workflows & analytics. Web applications, AI automations, databases, and dashboards." })} />
         <link rel="icon" href="/favicon.ico" />
       </Head>
     </>

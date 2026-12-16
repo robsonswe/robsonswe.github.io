@@ -1,11 +1,10 @@
 {
   "hero": {
-    "subtitle": "Software engineering & data analysis",
+    "subtitle": "Systems, workflows & analytics",
     "intro": "I build websites, web apps, and AI automations, and I manage and analyze business data, from the database to the dashboard."
   },
   "capabilities": {
     "title": "What I do",
-    "subtitle": "What I build in each area.",
     "items": [
       {
         "title": "Systems & architecture",
@@ -47,8 +46,8 @@
     "next": "Next"
   },
   "meta": {
-    "title": "Robson Santana | Software engineering & data analysis",
-    "description": "Robson Santana. Software engineering and data analysis: web applications, AI automations, databases, and dashboards."
+    "title": "Robson Santana | Systems, workflows & analytics",
+    "description": "Robson Santana. Systems, workflows and analytics: web applications, AI automations, databases, and dashboards."
   },
   "footer": {
     "copyright": "© {{year}} Robson Santana"

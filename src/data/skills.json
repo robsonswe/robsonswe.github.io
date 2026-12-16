@@ -20,6 +20,7 @@
   {
     "id": "ai",
     "skills": [
+      { "default": "n8n" },
       { "default": "Python" },
       {
         "default": "LLM API",

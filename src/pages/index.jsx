@@ -10,7 +10,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <MetaData pageTitle={t("meta.title", { defaultValue: "Robson Santana — Software engineering & data analysis" })} />
+      <MetaData pageTitle={t("meta.title", { defaultValue: "Robson Santana — Systems, workflows & analytics" })} />
       <main className="flex-1 max-w-5xl w-full mx-auto px-5 md:px-6 py-10 md:py-14 flex flex-col gap-10 md:gap-12">
         <EditorialHero />
         <Capabilities />
