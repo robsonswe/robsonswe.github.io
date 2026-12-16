@@ -3,13 +3,22 @@ import { ChevronDown } from "lucide-react";
 import { useSkills } from "../hooks/useSkills";
 
 export default function Capabilities() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { skillsData: groups, loading } = useSkills();
   const items = t("capabilities.items", { returnObjects: true });
 
   if (loading) return null;
 
   const list = Array.isArray(items) ? items : [];
+
+  const normalizeLang = (lang) => {
+    if (!lang) return "default";
+    const [language, country] = lang.split("-");
+    return country ? `${language}-${country.toLowerCase()}` : language;
+  };
+
+  const currentLang = normalizeLang(i18n.language);
+  const localizedSkill = (skill) => skill?.[currentLang] || skill?.default || "";
 
   return (
     <section aria-labelledby="stack-heading" className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -25,7 +34,7 @@ export default function Capabilities() {
       <div className="lg:col-span-8 border-t border-ink divide-y divide-rule">
         {list.map((item, index) => {
           const group = groups?.[index];
-          const stackLine = group?.skills?.join(" · ") ?? "";
+          const stackLine = group?.skills?.map(localizedSkill).join(" · ") ?? "";
           return (
             <details key={index} className="group">
               <summary className="list-none cursor-pointer py-5 flex items-baseline justify-between gap-4 hover:bg-paper-alt/60 px-2 transition-colors">

@@ -1,18 +1,82 @@
 [
   {
     "id": "systems",
-    "skills": ["Java", "Spring Boot", "Python", "TypeScript", "JavaScript", "React", "Next.js", "Arquitetura de sistemas"]
+    "skills": [
+      { "default": "Java" },
+      { "default": "Spring Boot" },
+      { "default": "Python" },
+      { "default": "TypeScript" },
+      { "default": "JavaScript" },
+      { "default": "React" },
+      { "default": "Next.js" },
+      {
+        "default": "Systems architecture",
+        "pt-pt": "Arquitetura de sistemas",
+        "pt-br": "Arquitetura de sistemas",
+        "es": "Arquitectura de sistemas"
+      }
+    ]
   },
   {
     "id": "ai",
-    "skills": ["Python", "API de LLM", "Function calling", "RAG", "Agentes", "Avaliação de modelos"]
+    "skills": [
+      { "default": "Python" },
+      {
+        "default": "LLM API",
+        "pt-pt": "API de LLM",
+        "pt-br": "API de LLM",
+        "es": "API de LLM"
+      },
+      { "default": "Function calling" },
+      { "default": "RAG" },
+      {
+        "default": "Agents",
+        "pt-pt": "Agentes",
+        "pt-br": "Agentes",
+        "es": "Agentes"
+      },
+      {
+        "default": "Model evaluation",
+        "pt-pt": "Avaliação de modelos",
+        "pt-br": "Avaliação de modelos",
+        "es": "Evaluación de modelos"
+      }
+    ]
   },
   {
     "id": "data",
-    "skills": ["SQL", "PostgreSQL", "Modelagem de dados", "Power BI"]
+    "skills": [
+      { "default": "SQL" },
+      { "default": "PostgreSQL" },
+      {
+        "default": "Data modeling",
+        "pt-pt": "Modelação de dados",
+        "pt-br": "Modelagem de dados",
+        "es": "Modelado de datos"
+      },
+      { "default": "Power BI" }
+    ]
   },
   {
     "id": "infrastructure",
-    "skills": ["Git", "Docker", "CI/CD", "Linux", "GCP", "Redes", "Cibersegurança"]
+    "skills": [
+      { "default": "Git" },
+      { "default": "Docker" },
+      { "default": "CI/CD" },
+      { "default": "Linux" },
+      { "default": "GCP" },
+      {
+        "default": "Networking",
+        "pt-pt": "Redes",
+        "pt-br": "Redes",
+        "es": "Redes"
+      },
+      {
+        "default": "Cybersecurity",
+        "pt-pt": "Cibersegurança",
+        "pt-br": "Cibersegurança",
+        "es": "Ciberseguridad"
+      }
+    ]
   }
 ]
