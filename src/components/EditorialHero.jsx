@@ -4,7 +4,7 @@ export default function EditorialHero() {
   const { t } = useTranslation();
 
   return (
-    <section aria-labelledby="ed-title" className="flex flex-col gap-8 pb-10 border-b border-rule">
+    <section aria-labelledby="ed-title" className="flex flex-col gap-8 pb-10">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
         <div className="lg:col-span-7 flex flex-col gap-2">
           <h1 id="ed-title" className="font-serif text-4xl md:text-5xl leading-tight tracking-tight text-ink">
