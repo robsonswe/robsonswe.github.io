@@ -1,26 +1,56 @@
 {
-  "about": {
-    "title": "About",
-    "paragraphs": [
-      "I work with data, software development, and infrastructure. I like putting ideas into practice."
+  "hero": {
+    "subtitle": "Software engineering & data analysis",
+    "intro": "I build websites, web apps, and AI automations, and I manage and analyze business data, from the database to the dashboard."
+  },
+  "capabilities": {
+    "title": "What I do",
+    "subtitle": "What I build in each area.",
+    "items": [
+      {
+        "title": "Systems & architecture",
+        "subtitle": "Websites, web apps, and internal systems",
+        "body": "I build websites, web apps, and internal systems, covering the screens people use and the server logic and database behind them."
+      },
+      {
+        "title": "AI & agent workflows",
+        "subtitle": "Agents connected to company data and tools",
+        "body": "I develop agentic workflows: AI agents connected to a company's data and software that carry out multi-step tasks and get deployed into its day-to-day operations."
+      },
+      {
+        "title": "Data",
+        "subtitle": "Databases, analysis, and visual dashboards",
+        "body": "I design and maintain databases that keep data consistent, secure, and fast to query, then analyze it to produce the metrics and dashboards behind business decisions."
+      },
+      {
+        "title": "Infrastructure & security",
+        "subtitle": "Cloud deployment, automated releases, and security fundamentals",
+        "body": "I deploy applications to the cloud with automated pipelines that test and release each update, applying foundational networking and security practices to keep them protected."
+      }
     ]
   },
-  "navbar": {
-    "about": "About",
-    "skills": "Skills",
-    "projects": "Projects"
+  "work": {
+    "title": "My Work",
+    "all": "All",
+    "filterLabel": "FILTER BY DISCIPLINE",
+    "stackScope": "Stack & full scope",
+    "categories": {
+      "se": "Software Engineering",
+      "da": "Data Analytics"
+    }
   },
-  "projects": {
-    "title": "Projects",
-    "details": "Details",
-    "live": "Preview",
-    "source": "Source Code",
-    "featured": "Featured"
+  "modal": {
+    "close": "CLOSE",
+    "livePreview": "Live preview",
+    "techStack": "TECH STACK",
+    "prev": "Prev",
+    "next": "Next"
   },
-  "skills": {
-    "title": "Tech Skills",
-    "languages": "Languages",
-    "frameworks": "Frameworks",
-    "tools": "Tools"
+  "meta": {
+    "title": "Robson Santana | Software engineering & data analysis",
+    "description": "Robson Santana. Software engineering and data analysis: web applications, AI automations, databases, and dashboards."
+  },
+  "footer": {
+    "copyright": "© {{year}} Robson Santana"
   }
 }

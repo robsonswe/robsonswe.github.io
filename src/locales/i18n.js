@@ -22,12 +22,28 @@ const importAllTranslations = () => {
 
 const resources = importAllTranslations();
 
+const isServer = typeof window === 'undefined';
+
+if (!isServer) {
+  i18n.use(LanguageDetector);
+}
+
 i18n
-  .use(LanguageDetector)
   .use(initReactI18next)
   .init({
     resources,
     fallbackLng: 'en',
+    // Pin the initial language to English on both server and client so the
+    // first client render matches the prerendered HTML. The browser language
+    // is applied post-mount in _app.js via i18n.changeLanguage().
+    lng: 'en',
+    // Read the browser language directly from navigator on demand and never
+    // cache it — otherwise the pinned `lng: 'en'` gets cached at init and
+    // detector.detect() would keep returning 'en'.
+    detection: {
+      order: ['navigator'],
+      caches: [],
+    },
     interpolation: {
       escapeValue: false,
     },

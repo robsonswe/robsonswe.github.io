@@ -10,7 +10,7 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
-  { ignores: [".next/", "postcss.config.mjs"] },
+  { ignores: [".next/", "out/", "postcss.config.mjs"] },
   ...compat.extends("next"),
   {
     rules: {

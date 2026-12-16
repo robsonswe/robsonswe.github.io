@@ -1,6 +1,8 @@
 [
     {
         "id": 1,
+        "category": "se",
+        "categories": ["se"],
         "name": {
             "default": "Praxis"
         },
@@ -14,15 +16,40 @@
             "pt": "Praxis é uma plataforma completa de aceleração de carreira construída com FastAPI e PostgreSQL. Oferece um editor estruturado de perfil e currículo, análise de compatibilidade com base em IA que mapeia seu perfil contra qualquer descrição de vaga, identificação automatizada de lacunas com itens prioritários, entrevistas simuladas específicas para cada cargo com feedback estruturado, avaliação comportamental SJT, crítica adversarial de currículo e um mentor de carreira com IA persistente. A interface oferece suporte a inglês, português, espanhol, francês e alemão.",
             "pt-br": "Praxis é uma plataforma completa de aceleração de carreira construída com FastAPI e PostgreSQL. Oferece um editor estruturado de perfil e currículo, análise de compatibilidade com IA que mapeia seu perfil contra qualquer descrição de vaga, identificação automatizada de lacunas com itens prioritários, entrevistas simuladas para cada cargo com feedback estruturado, avaliação comportamental SJT, crítica adversarial de currículo e um mentor de carreira com IA persistente. A interface oferece suporte a inglês, português, espanhol, francês e alemão."
         },
+        "caseStudy": {
+            "summary": {
+                "default": "Praxis is a full-stack career acceleration platform built with FastAPI and PostgreSQL. It provides a structured profile and resume editor, AI job-fit compatibility scoring, automated gap identification with priority items, simulated interviews with structured feedback, SJT behavioral evaluation, and a persistent AI career mentor across five languages. Server-rendered Jinja2 templates and Pydantic-validated LLM outputs keep transitions fast and scoring deterministic.",
+                "pt": "Praxis é uma plataforma completa de aceleração de carreira construída com FastAPI e PostgreSQL. Oferece um editor estruturado de perfil e currículo, análise de compatibilidade com base em IA que mapeia seu perfil contra qualquer descrição de vaga, identificação automatizada de lacunas com itens prioritários, entrevistas simuladas específicas para cada cargo com feedback estruturado, avaliação comportamental SJT, crítica adversarial de currículo e um mentor de carreira com IA persistente. A interface oferece suporte a inglês, português, espanhol, francês e alemão.",
+                "pt-br": "Praxis é uma plataforma completa de aceleração de carreira construída com FastAPI e PostgreSQL. Oferece um editor estruturado de perfil e currículo, análise de compatibilidade com IA que mapeia seu perfil contra qualquer descrição de vaga, identificação automatizada de lacunas com itens prioritários, entrevistas simuladas para cada cargo com feedback estruturado, avaliação comportamental SJT, crítica adversarial de currículo e um mentor de carreira com IA persistente. A interface oferece suporte a inglês, português, espanhol, francês e alemão."
+            },
+            "stack": "Python · FastAPI · PostgreSQL · Pydantic · Jinja2 · LLM",
+            "repoUrl": "https://github.com/robsonswe/praxis",
+            "repoLabel": {
+                "default": "Source code ↗",
+                "pt": "Código-fonte ↗",
+                "pt-br": "Código-fonte ↗"
+            },
+            "linkLabel": {
+                "default": "Details →",
+                "pt": "Detalhes →",
+                "pt-br": "Detalhes →"
+            }
+        },
         "techs": ["Python", "FastAPI", "PostgreSQL", "Pydantic", "Jinja2", "CSS", "JavaScript", "LLM"],
         "github": "https://github.com/robsonswe/praxis",
         "preview": "",
         "screenshot": "https://raw.githubusercontent.com/robsonswe/praxis/main/screenshot.png",
-        "featured": false,
+        "screenshotAlt": {
+            "default": "Praxis career acceleration platform interface",
+            "pt": "Interface da plataforma de aceleração de carreira Praxis",
+            "pt-br": "Interface da plataforma de aceleração de carreira Praxis"
+        },
         "sorting_order": 1
     },
     {
         "id": 2,
+        "category": "se",
+        "categories": ["se"],
         "name": {
             "default": "Studora"
         },
@@ -36,11 +63,34 @@
             "pt": "Studora é uma plataforma full-stack de estudos para concursos públicos. O frontend é construído com Next.js 16, TypeScript e Tailwind CSS 4, oferecendo fluxo de resolução de questões com justificativa obrigatória, simulados com temporizador por questão, análise de cobertura do edital com pontuação de prontidão e análises detalhadas de desempenho com consistência diária e domínio por disciplina. O backend é construído com Java 17 e Spring Boot 3, fornecendo uma API REST com banco de questões estruturado, taxonomia hierárquica de conteúdo e registro de respostas. O projeto segue uma filosofia content-first: correção e estrutura antes de gamificação.",
             "pt-br": "Studora é uma plataforma full-stack de estudos para concursos públicos. O frontend é construído com Next.js 16, TypeScript e Tailwind CSS 4, oferecendo fluxo de resolução de questões com justificativa obrigatória, simulados com temporizador por questão, análise de cobertura do edital com pontuação de prontidão e análises detalhadas de desempenho com consistência diária e domínio por disciplina. O backend é construído com Java 17 e Spring Boot 3, fornecendo uma API REST com banco de questões estruturado, taxonomia hierárquica de conteúdo e registro de respostas. O projeto segue uma filosofia content-first: correção e estrutura antes de gamificação."
         },
+        "caseStudy": {
+            "summary": {
+                "default": "Studora is a full-stack study platform for competitive public exams. Built with Next.js, TypeScript, and Tailwind CSS on the frontend and Java 17 / Spring Boot on the backend, it delivers mandatory-justification question flows, timed mock simulations, syllabus coverage scoring, and subject-level consistency analytics—prioritizing content structure over gamification.",
+                "pt": "Studora é uma plataforma full-stack de estudos para concursos públicos. O frontend é construído com Next.js 16, TypeScript e Tailwind CSS 4, oferecendo fluxo de resolução de questões com justificativa obrigatória, simulados com temporizador por questão, análise de cobertura do edital com pontuação de prontidão e análises detalhadas de desempenho com consistência diária e domínio por disciplina. O backend é construído com Java 17 e Spring Boot 3, fornecendo uma API REST com banco de questões estruturado, taxonomia hierárquica de conteúdo e registro de respostas. O projeto segue uma filosofia content-first: correção e estrutura antes de gamificação.",
+                "pt-br": "Studora é uma plataforma full-stack de estudos para concursos públicos. O frontend é construído com Next.js 16, TypeScript e Tailwind CSS 4, oferecendo fluxo de resolução de questões com justificativa obrigatória, simulados com temporizador por questão, análise de cobertura do edital com pontuação de prontidão e análises detalhadas de desempenho com consistência diária e domínio por disciplina. O backend é construído com Java 17 e Spring Boot 3, fornecendo uma API REST com banco de questões estruturado, taxonomia hierárquica de conteúdo e registro de respostas. O projeto segue uma filosofia content-first: correção e estrutura antes de gamificação."
+            },
+            "stack": "Next.js · TypeScript · Tailwind CSS · Java · Spring Boot · SQLite · Recharts · PostgreSQL",
+            "repoUrl": "https://github.com/robsonswe/studora-frontend",
+            "repoLabel": {
+                "default": "Source code ↗",
+                "pt": "Código-fonte ↗",
+                "pt-br": "Código-fonte ↗"
+            },
+            "linkLabel": {
+                "default": "Details →",
+                "pt": "Detalhes →",
+                "pt-br": "Detalhes →"
+            }
+        },
         "techs": ["Next.js", "TypeScript", "Tailwind CSS", "Java", "Spring Boot", "SQLite", "Recharts", "PostgreSQL"],
         "github": "https://github.com/robsonswe/studora-frontend",
         "preview": "",
         "screenshot": "https://raw.githubusercontent.com/robsonswe/studora-frontend/main/screenshot.png",
-        "featured": false,
+        "screenshotAlt": {
+            "default": "Studora study platform interface",
+            "pt": "Interface da plataforma de estudos Studora",
+            "pt-br": "Interface da plataforma de estudos Studora"
+        },
         "sorting_order": 2
     }
 ]

@@ -1,73 +1,26 @@
-import { useEffect, useState } from "react";
-import i18n from "../locales/i18n";
+import "../locales/i18n";
 import MetaData from "../components/metadata";
-import Navbar from "../components/navbar";
-import About from "../components/about";
-import Projects from "../components/projects";
-import Skills from "../components/skills";
-import { ArrowUp } from "lucide-react";
-import Hero from "../components/hero";
+import EditorialHero from "../components/EditorialHero";
+import Capabilities from "../components/Capabilities";
+import WorkLedger from "../components/WorkLedger";
+import { useTranslation } from "react-i18next";
 
 export default function Home() {
-  const [showBackToTop, setShowBackToTop] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowBackToTop(window.scrollY > 300);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
-  useEffect(() => {
-    const handleHashChange = () => {
-      const hash = window.location.hash;
-      if (hash) {
-        const element = document.querySelector(hash);
-        if (element) {
-          element.scrollIntoView({ behavior: "smooth" });
-        }
-      }
-    };
-
-    window.addEventListener("hashchange", handleHashChange);
-    handleHashChange();
-
-    return () => {
-      window.removeEventListener("hashchange", handleHashChange);
-    };
-  }, []);
+  const { t } = useTranslation();
 
   return (
-    <div className="relative min-h-screen bg-canvas text-ink">
-      <MetaData pageTitle="Robson Santana | Software Engineer" />
-      <Navbar />
-
-      <main className="px-4 py-12 mx-auto max-w-[920px]">
-        <Hero />
-        <About />
-        <Skills />
-        <Projects />
+    <div className="min-h-screen flex flex-col">
+      <MetaData pageTitle={t("meta.title", { defaultValue: "Robson Santana — Software engineering & data analysis" })} />
+      <main className="flex-1 max-w-5xl w-full mx-auto px-5 md:px-6 py-10 md:py-14 flex flex-col gap-10 md:gap-12">
+        <EditorialHero />
+        <Capabilities />
+        <WorkLedger />
       </main>
-
-      <footer className="py-8 text-center border-t border-border text-muted text-sm">
-        &copy; {new Date().getFullYear()} Robson Santana. All rights reserved.
+      <footer className="border-t border-ink">
+        <div className="max-w-5xl mx-auto px-5 md:px-6 py-5 flex items-center justify-center font-mono text-xs text-ink-muted">
+          <span>{t("footer.copyright", { year: new Date().getFullYear() })}</span>
+        </div>
       </footer>
-
-      {showBackToTop && (
-        <button
-          onClick={scrollToTop}
-          className="fixed p-3 transition-all duration-300 border rounded-full shadow-lg bottom-6 right-6 bg-surface border-border text-muted hover:text-ink hover:border-primary/30 hover:shadow-primary/5 group"
-          aria-label="Back to top"
-        >
-          <ArrowUp size={20} className="transition-colors group-hover:text-primary" />
-        </button>
-      )}
     </div>
   );
 }

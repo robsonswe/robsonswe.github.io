@@ -1,26 +1,56 @@
 {
-  "about": {
-    "title": "Sobre",
-    "paragraphs": [
-      "Trabalho com dados, desenvolvimento de software e infraestrutura. Gosto de colocar ideias em prática."
+  "hero": {
+    "subtitle": "Engenharia de software e análise de dados",
+    "intro": "Desenvolvo sites, web apps e automações com IA, e gerencio e analiso dados de negócio, do banco de dados ao dashboard."
+  },
+  "capabilities": {
+    "title": "O que eu faço",
+    "subtitle": "O que construo em cada área.",
+    "items": [
+      {
+        "title": "Sistemas e arquitetura",
+        "subtitle": "Sites, web apps e sistemas internos",
+        "body": "Desenvolvo sites, web apps e sistemas internos, das telas que as pessoas usam ao servidor e ao banco de dados por trás delas."
+      },
+      {
+        "title": "IA e workflows de agentes",
+        "subtitle": "Agentes conectados aos dados e às ferramentas da empresa",
+        "body": "Desenvolvo workflows agênticos: agentes de IA conectados aos dados e aos sistemas de uma empresa, que executam tarefas em várias etapas e entram em uso na rotina da operação."
+      },
+      {
+        "title": "Dados",
+        "subtitle": "Bancos de dados, análise e dashboards",
+        "body": "Projeto e mantenho bancos de dados que deixam os dados consistentes, seguros e rápidos de consultar, e depois analiso essas informações para gerar as métricas e os dashboards que embasam as decisões do negócio."
+      },
+      {
+        "title": "Infraestrutura e segurança",
+        "subtitle": "Deploy na nuvem, releases automatizados e fundamentos de segurança",
+        "body": "Faço o deploy de aplicações na nuvem com pipelines automatizados que testam e liberam cada atualização, aplicando fundamentos de redes e segurança para mantê-las protegidas."
+      }
     ]
   },
-  "navbar": {
-    "about": "Sobre",
-    "skills": "Conhecimentos",
-    "projects": "Projetos"
+  "work": {
+    "title": "Meu Trabalho",
+    "all": "Tudo",
+    "filterLabel": "FILTRAR POR DISCIPLINA",
+    "stackScope": "Stack e escopo completo",
+    "categories": {
+      "se": "Engenharia de Software",
+      "da": "Análise de Dados"
+    }
   },
-  "projects": {
-    "title": "Projetos",
-    "details": "Detalhes",
-    "live": "Prévia",
-    "source": "Código Fonte",
-    "featured": "Destaque"
+  "modal": {
+    "close": "FECHAR",
+    "livePreview": "Prévia ao vivo",
+    "techStack": "STACK TÉCNICA",
+    "prev": "Anterior",
+    "next": "Próximo"
   },
-  "skills": {
-    "title": "Conhecimentos Técnicos",
-    "languages": "Linguagens",
-    "frameworks": "Frameworks",
-    "tools": "Ferramentas"
+  "meta": {
+    "title": "Robson Santana | Engenharia de software e análise de dados",
+    "description": "Robson Santana. Engenharia de software e análise de dados: aplicações web, automações com IA, bancos de dados e dashboards."
+  },
+  "footer": {
+    "copyright": "© {{year}} Robson Santana"
   }
 }

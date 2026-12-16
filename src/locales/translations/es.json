@@ -1,26 +1,56 @@
 {
-  "about": {
-    "title": "Sobre mí",
-    "paragraphs": [
-      "Trabajo con datos, desarrollo de software e infraestructura. Me gusta poner ideas en práctica."
+  "hero": {
+    "subtitle": "Ingeniería de software y análisis de datos",
+    "intro": "Desarrollo sitios web, web apps y automatizaciones con IA, y gestiono y analizo datos de negocio, desde la base de datos hasta el dashboard."
+  },
+  "capabilities": {
+    "title": "Qué hago",
+    "subtitle": "Lo que construyo en cada área.",
+    "items": [
+      {
+        "title": "Sistemas y arquitectura",
+        "subtitle": "Sitios web, web apps y sistemas internos",
+        "body": "Desarrollo sitios web, web apps y sistemas internos, desde las pantallas que usa la gente hasta el servidor y la base de datos que hay detrás."
+      },
+      {
+        "title": "IA y workflows de agentes",
+        "subtitle": "Agentes conectados a los datos y las herramientas de la empresa",
+        "body": "Desarrollo workflows agénticos: agentes de IA conectados a los datos y al software de una empresa, que ejecutan tareas de varios pasos y se despliegan en su operación diaria."
+      },
+      {
+        "title": "Datos",
+        "subtitle": "Bases de datos, análisis y dashboards",
+        "body": "Diseño y mantengo bases de datos que conservan los datos consistentes, seguros y rápidos de consultar, y luego analizo esa información para producir las métricas y los dashboards que respaldan las decisiones del negocio."
+      },
+      {
+        "title": "Infraestructura y seguridad",
+        "subtitle": "Despliegue en la nube, releases automatizados y fundamentos de seguridad",
+        "body": "Despliego aplicaciones en la nube con pipelines automatizados que prueban y liberan cada actualización, y aplico fundamentos de redes y seguridad para mantenerlas protegidas."
+      }
     ]
   },
-  "navbar": {
-    "about": "Sobre mí",
-    "skills": "Habilidades",
-    "projects": "Proyectos"
+  "work": {
+    "title": "Mi Trabajo",
+    "all": "Todo",
+    "filterLabel": "FILTRAR POR DISCIPLINA",
+    "stackScope": "Stack y alcance completo",
+    "categories": {
+      "se": "Ingeniería de Software",
+      "da": "Análisis de Datos"
+    }
   },
-  "skills": {
-    "title": "Habilidades Técnicas",
-    "languages": "Lenguajes",
-    "frameworks": "Frameworks",
-    "tools": "Herramientas"
+  "modal": {
+    "close": "CERRAR",
+    "livePreview": "Vista previa en vivo",
+    "techStack": "STACK TÉCNICO",
+    "prev": "Anterior",
+    "next": "Siguiente"
   },
-  "projects": {
-    "title": "Proyectos",
-    "details": "Detalles",
-    "live": "Vista previa",
-    "source": "Código fuente",
-    "featured": "Destacado"
+  "meta": {
+    "title": "Robson Santana | Ingeniería de software y análisis de datos",
+    "description": "Robson Santana. Ingeniería de software y análisis de datos: aplicaciones web, automatizaciones con IA, bases de datos y dashboards."
+  },
+  "footer": {
+    "copyright": "© {{year}} Robson Santana"
   }
 }
