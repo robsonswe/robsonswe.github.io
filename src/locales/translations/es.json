@@ -1,30 +1,26 @@
 {
   "hero": {
-    "subtitle": "Sistemas, workflows y analytics",
-    "intro": "Desarrollo sitios web, web apps y automatizaciones con IA, y gestiono y analizo datos de negocio, desde la base de datos hasta el dashboard."
+    "subtitle": "Sistemas, automatización y datos",
+    "intro": "Desarrollo sistemas y automatización con IA. Gestiono y analizo datos de negocio, de la base de datos al dashboard."
   },
   "capabilities": {
     "title": "Qué hago",
     "items": [
       {
         "title": "Sistemas y arquitectura",
-        "subtitle": "Sitios web, web apps y sistemas internos",
-        "body": "Desarrollo sitios web, web apps y sistemas internos, desde las pantallas que usa la gente hasta el servidor y la base de datos que hay detrás."
+        "subtitle": "Sitios web, web apps y sistemas internos"
       },
       {
-        "title": "IA y workflows de agentes",
-        "subtitle": "Agentes conectados a los datos y las herramientas de la empresa",
-        "body": "Desarrollo workflows agénticos: agentes de IA conectados a los datos y al software de una empresa, que ejecutan tareas de varios pasos y se despliegan en su operación diaria."
+        "title": "IA y automatización",
+        "subtitle": "Agentes conectados a los datos y las herramientas de la empresa"
       },
       {
         "title": "Datos",
-        "subtitle": "Bases de datos, análisis y dashboards",
-        "body": "Diseño y mantengo bases de datos que conservan los datos consistentes, seguros y rápidos de consultar, y luego analizo esa información para producir las métricas y los dashboards que respaldan las decisiones del negocio."
+        "subtitle": "Bases de datos, análisis y dashboards"
       },
       {
         "title": "Infraestructura y seguridad",
-        "subtitle": "Despliegue en la nube, releases automatizados y fundamentos de seguridad",
-        "body": "Despliego aplicaciones en la nube con pipelines automatizados que prueban y liberan cada actualización, y aplico fundamentos de redes y seguridad para mantenerlas protegidas."
+        "subtitle": "Despliegue en la nube, CI/CD y seguridad de la información"
       }
     ]
   },
@@ -46,8 +42,8 @@
     "next": "Siguiente"
   },
   "meta": {
-    "title": "Robson Santana | Sistemas, workflows y analytics",
-    "description": "Robson Santana. Sistemas, workflows y analytics: aplicaciones web, automatizaciones con IA, bases de datos y dashboards."
+    "title": "Robson Santana | Sistemas, automatización y datos",
+    "description": "Robson Santana. Sistemas, automatización y datos: aplicaciones web, agentes de IA, bases de datos y dashboards."
   },
   "footer": {
     "copyright": "© {{year}} Robson Santana"

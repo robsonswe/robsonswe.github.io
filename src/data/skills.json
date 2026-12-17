@@ -28,19 +28,11 @@
         "pt-br": "API de LLM",
         "es": "API de LLM"
       },
-      { "default": "Function calling" },
-      { "default": "RAG" },
       {
         "default": "Agents",
         "pt-pt": "Agentes",
         "pt-br": "Agentes",
         "es": "Agentes"
-      },
-      {
-        "default": "Model evaluation",
-        "pt-pt": "Avaliação de modelos",
-        "pt-br": "Avaliação de modelos",
-        "es": "Evaluación de modelos"
       }
     ]
   },

@@ -1,30 +1,26 @@
 {
   "hero": {
-    "subtitle": "Systems, workflows & analytics",
-    "intro": "I build websites, web apps, and AI automations, and I manage and analyze business data, from the database to the dashboard."
+    "subtitle": "Software, AI automation & data",
+    "intro": "I build software and AI automation. I manage and analyze business data, from the database to the dashboard."
   },
   "capabilities": {
     "title": "What I do",
     "items": [
       {
         "title": "Systems & architecture",
-        "subtitle": "Websites, web apps, and internal systems",
-        "body": "I build websites, web apps, and internal systems, covering the screens people use and the server logic and database behind them."
+        "subtitle": "Websites, web apps, and internal systems"
       },
       {
-        "title": "AI & agent workflows",
-        "subtitle": "Agents connected to company data and tools",
-        "body": "I develop agentic workflows: AI agents connected to a company's data and software that carry out multi-step tasks and get deployed into its day-to-day operations."
+        "title": "AI agents",
+        "subtitle": "Automation connected to company data and tools"
       },
       {
         "title": "Data",
-        "subtitle": "Databases, analysis, and visual dashboards",
-        "body": "I design and maintain databases that keep data consistent, secure, and fast to query, then analyze it to produce the metrics and dashboards behind business decisions."
+        "subtitle": "Databases, analytics, and dashboards"
       },
       {
         "title": "Infrastructure & security",
-        "subtitle": "Cloud deployment, automated releases, and security fundamentals",
-        "body": "I deploy applications to the cloud with automated pipelines that test and release each update, applying foundational networking and security practices to keep them protected."
+        "subtitle": "Cloud deployment, CI/CD, and security best practices"
       }
     ]
   },
@@ -46,8 +42,8 @@
     "next": "Next"
   },
   "meta": {
-    "title": "Robson Santana | Systems, workflows & analytics",
-    "description": "Robson Santana. Systems, workflows and analytics: web applications, AI automations, databases, and dashboards."
+    "title": "Robson Santana | Software, AI automation & data",
+    "description": "Robson Santana. Software, AI automation and data: applications, AI agents, databases, and dashboards."
   },
   "footer": {
     "copyright": "© {{year}} Robson Santana"

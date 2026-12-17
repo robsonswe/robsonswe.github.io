@@ -1,30 +1,26 @@
 {
   "hero": {
-    "subtitle": "Sistemas, workflows e analytics",
-    "intro": "Desenvolvo sítios, aplicações web e automações com IA, e gero e analiso dados de negócio, da base de dados ao painel."
+    "subtitle": "Sistemas, automações e dados",
+    "intro": "Desenvolvo sistemas e automações com IA. Giro e analiso dados de negócio, da base de dados ao painel."
   },
   "capabilities": {
     "title": "O que faço",
     "items": [
       {
         "title": "Sistemas e arquitetura",
-        "subtitle": "Sítios, aplicações web e sistemas internos",
-        "body": "Desenvolvo sítios, aplicações web e sistemas internos, dos ecrãs que as pessoas usam ao servidor e à base de dados por trás deles."
+        "subtitle": "Sítios, aplicações web e sistemas internos"
       },
       {
-        "title": "IA e fluxos de trabalho de agentes",
-        "subtitle": "Agentes ligados aos dados e às ferramentas da empresa",
-        "body": "Desenvolvo fluxos de trabalho agênticos: agentes de IA ligados aos dados e aos sistemas de uma empresa, que executam tarefas em várias etapas e passam a fazer parte da rotina operacional."
+        "title": "IA e automação",
+        "subtitle": "Agentes ligados aos dados e às ferramentas da empresa"
       },
       {
         "title": "Dados",
-        "subtitle": "Bases de dados, análise e painéis",
-        "body": "Projeto e mantenho bases de dados que mantêm a informação consistente, segura e rápida de consultar, e depois analiso essa informação para gerar as métricas e os painéis que fundamentam as decisões do negócio."
+        "subtitle": "Bases de dados, análise e painéis"
       },
       {
         "title": "Infraestrutura e segurança",
-        "subtitle": "Implementação na nuvem, lançamentos automatizados e fundamentos de segurança",
-        "body": "Implemento aplicações na nuvem com pipelines automatizados que testam e lançam cada atualização, aplicando fundamentos de redes e segurança para as manter protegidas."
+        "subtitle": "Implementação na nuvem, CI/CD e segurança da informação"
       }
     ]
   },
@@ -46,8 +42,8 @@
     "next": "Seguinte"
   },
   "meta": {
-    "title": "Robson Santana | Sistemas, workflows e analytics",
-    "description": "Robson Santana. Sistemas, workflows e analytics: aplicações web, automações com IA, bases de dados e painéis."
+    "title": "Robson Santana | Sistemas, automações e dados",
+    "description": "Robson Santana. Sistemas, automações e dados: aplicações web, agentes de IA, bases de dados e painéis."
   },
   "footer": {
     "copyright": "© {{year}} Robson Santana"
