@@ -27,7 +27,7 @@ export default function Capabilities() {
   };
 
   const currentLang = normalizeLang(i18n.language);
-  const localizedSkill = (skill) => skill?.[currentLang] || skill?.default || "";
+  const localized = (value) => value?.[currentLang] || value?.default || "";
 
   return (
     <section aria-labelledby="stack-heading" className="flex flex-col">
@@ -71,8 +71,6 @@ export default function Capabilities() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[0.9rem]">
         {list.map((item, index) => {
           const Visual = visuals[index];
-          const group = groups?.[index];
-          const stackLine = group?.skills?.map(localizedSkill).join(" · ") ?? "";
           return (
             <article
               key={index}
@@ -91,7 +89,7 @@ export default function Capabilities() {
                 </div>
               </div>
 
-              <div className="p-4 flex flex-col justify-between gap-[0.85rem] flex-1">
+              <div className="p-4 flex flex-col gap-[0.85rem] flex-1">
                 <div>
                   <h3 className="font-serif text-[1.06rem] leading-tight mb-[0.45rem]">
                     {item.title}
@@ -100,13 +98,24 @@ export default function Capabilities() {
                     {item.subtitle}
                   </p>
                 </div>
-                <div className="font-mono text-[0.66rem] text-ink-muted border-t border-rule pt-[0.55rem] leading-relaxed">
-                  {stackLine}
-                </div>
               </div>
             </article>
           );
         })}
+      </div>
+
+      {/* Tool-category directory */}
+      <div className="mt-[1.1rem] border border-rule bg-paper-bright px-[1.4rem] py-[1.25rem]">
+        {(groups || []).map((group) => (
+          <div key={group.id} className="mb-[1.25rem] last:mb-0">
+            <div className="font-mono text-[0.7rem] font-bold text-accent uppercase tracking-[0.05em] border-b border-rule pb-[0.4rem] mb-[0.55rem]">
+              {localized(group.title)}
+            </div>
+            <p className="font-sans text-[0.8rem] leading-[1.65] text-ink">
+              {(group.skills || []).map((skill) => localized(skill)).join(", ")}
+            </p>
+          </div>
+        ))}
       </div>
     </section>
   );

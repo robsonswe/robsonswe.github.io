@@ -1,75 +1,123 @@
 [
   {
-    "id": "systems",
+    "id": "languages",
+    "title": {
+      "default": "Languages",
+      "pt-pt": "Linguagens",
+      "pt-br": "Linguagens",
+      "es": "Lenguajes"
+    },
     "skills": [
-      { "default": "Java" },
-      { "default": "Spring Boot" },
-      { "default": "Python" },
-      { "default": "TypeScript" },
       { "default": "JavaScript" },
+      { "default": "TypeScript" },
+      { "default": "Python" },
+      { "default": "Java" },
+      { "default": "SQL" }
+    ]
+  },
+  {
+    "id": "web",
+    "title": {
+      "default": "Web & Systems",
+      "pt-pt": "Web e sistemas",
+      "pt-br": "Web e sistemas",
+      "es": "Web y sistemas"
+    },
+    "skills": [
       { "default": "React" },
+      { "default": "Node.js" },
+      {
+        "default": "REST APIs",
+        "pt-pt": "APIs REST",
+        "pt-br": "APIs REST",
+        "es": "APIs REST"
+      },
+      {
+        "default": "Automated testing",
+        "pt-pt": "Testes automatizados",
+        "pt-br": "Testes automatizados",
+        "es": "Pruebas automatizadas"
+      },
+      { "default": "Agile" },
+      { "default": "Spring Boot" },
       { "default": "Next.js" },
       {
-        "default": "Systems architecture",
-        "pt-pt": "Arquitetura de sistemas",
-        "pt-br": "Arquitetura de sistemas",
-        "es": "Arquitectura de sistemas"
+        "default": "Software architecture",
+        "pt-pt": "Arquitetura de software",
+        "pt-br": "Arquitetura de software",
+        "es": "Arquitectura de software"
       }
     ]
   },
   {
     "id": "ai",
+    "title": {
+      "default": "AI & Agents",
+      "pt-pt": "IA e agentes",
+      "pt-br": "IA e agentes",
+      "es": "IA y agentes"
+    },
     "skills": [
-      { "default": "n8n" },
-      { "default": "Python" },
       {
         "default": "LLM API",
         "pt-pt": "API de LLM",
         "pt-br": "API de LLM",
         "es": "API de LLM"
       },
+      { "default": "RAG" },
+      { "default": "Function calling" },
       {
         "default": "Agents",
         "pt-pt": "Agentes",
         "pt-br": "Agentes",
         "es": "Agentes"
-      }
+      },
+      { "default": "n8n" }
     ]
   },
   {
     "id": "data",
+    "title": {
+      "default": "Data & BI",
+      "pt-pt": "Dados e BI",
+      "pt-br": "Dados e BI",
+      "es": "Datos y BI"
+    },
     "skills": [
-      { "default": "SQL" },
-      { "default": "PostgreSQL" },
+      { "default": "Power BI" },
+      { "default": "Excel" },
       {
         "default": "Data modeling",
         "pt-pt": "Modelação de dados",
         "pt-br": "Modelagem de dados",
         "es": "Modelado de datos"
       },
-      { "default": "Power BI" }
+      { "default": "pandas" },
+      { "default": "ETL" },
+      { "default": "PostgreSQL" },
+      { "default": "SQLite" }
     ]
   },
   {
-    "id": "infrastructure",
+    "id": "cloud",
+    "title": {
+      "default": "Cloud & Ops",
+      "pt-pt": "Nuvem e operações",
+      "pt-br": "Nuvem e operações",
+      "es": "Nube y operaciones"
+    },
     "skills": [
-      { "default": "Git" },
-      { "default": "Docker" },
-      { "default": "CI/CD" },
       { "default": "Linux" },
+      { "default": "Docker" },
+      { "default": "Kubernetes" },
+      { "default": "CI/CD" },
+      { "default": "Terraform" },
+      { "default": "AWS" },
+      { "default": "Prometheus" },
+      { "default": "Grafana" },
       { "default": "GCP" },
-      {
-        "default": "Networking",
-        "pt-pt": "Redes",
-        "pt-br": "Redes",
-        "es": "Redes"
-      },
-      {
-        "default": "Cybersecurity",
-        "pt-pt": "Cibersegurança",
-        "pt-br": "Cibersegurança",
-        "es": "Ciberseguridad"
-      }
+      { "default": "Ansible" },
+      { "default": "Git" }
     ]
   }
 ]

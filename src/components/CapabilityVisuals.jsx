@@ -101,31 +101,45 @@ export function DataVisual() {
 export function InfrastructureVisual() {
   return (
     <div className="font-mono">
-      <div className="flex items-center justify-between border-b border-rule pb-1 mb-1">
-        <svg width="32" height="20" viewBox="0 0 36 22" fill="none">
-          <rect x="2" y="10" width="7" height="5" stroke="#1d1c19" fill="#f6f4ef" />
-          <rect x="11" y="10" width="7" height="5" stroke="#1d1c19" fill="#f6f4ef" />
-          <rect x="20" y="10" width="7" height="5" stroke="#9b4328" fill="#f6f4ef" />
-          <rect x="11" y="3" width="7" height="5" stroke="#9b4328" fill="#f6f4ef" />
-          <rect x="20" y="3" width="7" height="5" stroke="#1d1c19" fill="#f6f4ef" />
-          <path d="M1 17 H34" stroke="#1d1c19" strokeWidth="1.2" />
-        </svg>
-        <div className="text-right leading-tight">
-          <div className="font-medium">containers: 5/5</div>
-          <div className="text-[0.5rem] text-ink-muted">isolated bridge net</div>
-        </div>
+      <div className="flex justify-between text-[0.5rem] text-ink-muted border-b border-rule pb-[3px] mb-[5px]">
+        <span>git: main → cluster</span>
+        <b className="text-accent font-medium">3/3 pods ✓</b>
       </div>
-      <div className="grid grid-cols-3 gap-[3px] text-[0.49rem] text-center">
-        <span className="bg-paper border border-rule py-[2px] text-ink-muted whitespace-nowrap transition-colors group-hover/card:border-[#b9b2a4]">
-          Firewall <b className="text-accent font-medium">✓</b>
-        </span>
-        <span className="bg-paper border border-rule py-[2px] text-ink-muted whitespace-nowrap transition-colors group-hover/card:border-[#b9b2a4]">
-          TLS/Auth <b className="text-accent font-medium">✓</b>
-        </span>
-        <span className="bg-paper border border-rule py-[2px] text-ink-muted whitespace-nowrap transition-colors group-hover/card:border-[#b9b2a4]">
-          CI/CD <b className="text-accent font-medium">✓</b>
-        </span>
-      </div>
+      <svg viewBox="0 0 220 42" width="100%" fill="none" className="block">
+        {/* Pipeline track */}
+        <line x1="16" y1="16" x2="112" y2="16" stroke="#1d1c19" strokeWidth="1.1" />
+        <polyline points="108,13 113,16 108,19" stroke="#9b4328" strokeWidth="1.1" fill="none" />
+
+        <circle cx="16" cy="16" r="5.5" fill="#fbfaf7" stroke="#1d1c19" strokeWidth="1" />
+        <polyline points="14,16 15.5,17.5 18.2,14.5" stroke="#1d1c19" strokeWidth="1" />
+        <text x="16" y="32" textAnchor="middle" fill="#666159" fontSize="6.2" fontFamily="IBM Plex Mono">push</text>
+
+        <circle cx="54" cy="16" r="5.5" fill="#fbfaf7" stroke="#1d1c19" strokeWidth="1" />
+        <polyline points="52,16 53.5,17.5 56.2,14.5" stroke="#1d1c19" strokeWidth="1" />
+        <text x="54" y="32" textAnchor="middle" fill="#666159" fontSize="6.2" fontFamily="IBM Plex Mono">build</text>
+
+        <circle cx="92" cy="16" r="5.5" fill="#9b4328" stroke="#9b4328" strokeWidth="1" />
+        <polyline points="90,16 91.5,17.5 94.2,14.5" stroke="#fbfaf7" strokeWidth="1.1" />
+        <text x="92" y="32" textAnchor="middle" fill="#9b4328" fontSize="6.2" fontFamily="IBM Plex Mono">deploy</text>
+
+        {/* Cluster */}
+        <rect x="118" y="2" width="100" height="38" rx="2" stroke="#c9c3b6" strokeDasharray="3 2" fill="#f6f4ef" />
+        <polygon points="142,8 156,14 142,20 128,14" fill="#fbfaf7" stroke="#1d1c19" strokeWidth="1" />
+        <polygon points="128,14 142,20 142,32 128,26" fill="#ece8de" stroke="#1d1c19" strokeWidth="1" />
+        <polygon points="156,14 142,20 142,32 156,26" fill="#fbfaf7" stroke="#9b4328" strokeWidth="1" />
+
+        <rect x="164" y="7" width="46" height="8" rx="1.5" fill="#fbfaf7" stroke="#1d1c19" strokeWidth="0.9" />
+        <circle cx="170" cy="11" r="1.5" fill="#9b4328" />
+        <text x="175" y="13" fill="#1d1c19" fontSize="5.5" fontFamily="IBM Plex Mono">pod-01</text>
+
+        <rect x="164" y="17" width="46" height="8" rx="1.5" fill="#fbfaf7" stroke="#1d1c19" strokeWidth="0.9" />
+        <circle cx="170" cy="21" r="1.5" fill="#9b4328" />
+        <text x="175" y="23" fill="#1d1c19" fontSize="5.5" fontFamily="IBM Plex Mono">pod-02</text>
+
+        <rect x="164" y="27" width="46" height="8" rx="1.5" fill="#fbfaf7" stroke="#9b4328" strokeWidth="0.9" />
+        <circle cx="170" cy="31" r="1.5" fill="#9b4328" />
+        <text x="175" y="33" fill="#9b4328" fontSize="5.5" fontFamily="IBM Plex Mono">pod-03</text>
+      </svg>
     </div>
   );
 }
